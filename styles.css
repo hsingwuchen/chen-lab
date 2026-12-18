@@ -32,6 +32,13 @@ body {
   background: var(--bg-light);
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
 }
 
 h1, h2, h3 {
@@ -186,6 +193,10 @@ h1, .section-header h2 {
   grid-template-columns: 1.2fr 0.85fr;
   gap: 44px;
   align-items: center;
+}
+
+.hero-grid > * {
+  min-width: 0;
 }
 
 .eyebrow {
@@ -477,6 +488,10 @@ h1, .section-header h2 {
   grid-template-columns: 0.72fr 1.28fr;
   gap: 28px;
   align-items: start;
+}
+
+.pi-bio-grid > * {
+  min-width: 0;
 }
 
 .pi-bio-right {
