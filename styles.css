@@ -307,6 +307,17 @@ h1, .section-header h2 {
 .pi-card-top h2 {
   font-size: 1.25rem;
   margin-bottom: 2px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.zh-name {
+  font-size: 0.96rem;
+  font-weight: 500;
+  color: var(--accent-gold);
+  letter-spacing: 0.04em;
 }
 
 .pi-creds {
